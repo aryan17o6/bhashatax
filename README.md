@@ -4,7 +4,7 @@
 `bhashatax` measures that *Indic token tax* on your own prompts, shows it in rupees and dollars, and cuts it where it can.
 
 [![CI](https://github.com/aryan17o6/bhashatax/actions/workflows/ci.yml/badge.svg)](https://github.com/aryan17o6/bhashatax/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 LLM APIs bill per token, and tokenizers were trained mostly on English. So an Indian startup sending
@@ -77,7 +77,7 @@ pip install git+https://github.com/aryan17o6/bhashatax          # core: OpenAI t
 pip install "bhashatax[hf] @ git+https://github.com/aryan17o6/bhashatax"   # + Llama, Gemma, Qwen, Sarvam
 ```
 
-Python 3.9+. The only required dependency is `tiktoken`. It downloads each vocabulary once and
+Python 3.10+. The only required dependency is `tiktoken`. It downloads each vocabulary once and
 caches it; after that everything runs offline.
 
 ## Use it

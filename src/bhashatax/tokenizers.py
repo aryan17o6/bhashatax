@@ -22,9 +22,10 @@ from __future__ import annotations
 import json
 import os
 import urllib.request
+from collections.abc import Callable
 from dataclasses import dataclass, field
 from functools import cache
-from typing import Callable, Protocol
+from typing import Protocol
 
 __all__ = ["Tokenizer", "get_tokenizer", "get_tokenizers", "PRESETS", "DEFAULT_TOKENIZERS"]
 

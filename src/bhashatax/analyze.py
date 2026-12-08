@@ -180,7 +180,7 @@ def measure(
         raise ValueError("labels must match texts one-to-one.")
 
     segs: list[Segment] = []
-    for text, en, lab in zip(texts, eng, labs):
+    for text, en, lab in zip(texts, eng, labs, strict=True):
         mix = detect(text)
         seg = Segment(text=text, script=mix.dominant if mix.total else "None", english=en or None, label=lab)
         if romanize_text and can_romanize(text):

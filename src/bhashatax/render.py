@@ -31,7 +31,7 @@ def _pct(v: float | None) -> str:
 def _table(headers: list[str], rows: list[list[str]], align: str) -> str:
     widths = [max(len(h), *(len(r[i]) for r in rows)) for i, h in enumerate(headers)]
     def fmt(cells: list[str]) -> str:
-        return "  ".join(c.ljust(w) if a == "l" else c.rjust(w) for c, w, a in zip(cells, widths, align))
+        return "  ".join(c.ljust(w) if a == "l" else c.rjust(w) for c, w, a in zip(cells, widths, align, strict=True))
     line = "  ".join("─" * w for w in widths)
     body = [fmt(r) for r in rows]
     if rows and rows[-1][0] == "ALL":
